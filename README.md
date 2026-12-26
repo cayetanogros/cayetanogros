@@ -58,8 +58,8 @@ A native image compressor and converter for macOS: JPG, PNG, WebP, HEIC, AVIF an
 
 **[⬇ Download for Mac](https://github.com/cayetanogros/GrosConvert/releases/latest/download/GrosConvert.dmg)**
 
-<a href="https://cdn.jsdelivr.net/gh/cayetanogros/cayetanogros@main/media/grosconvert-en.mp4">
-  <img src="https://raw.githubusercontent.com/cayetanogros/cayetanogros/main/media/grosconvert.jpg" width="640" alt="Watch the GrosConvert video">
+<a href="https://cdn.jsdelivr.net/gh/cayetanogros/GrosConvert@main/docs/grosconvert-en.mp4">
+  <img src="https://raw.githubusercontent.com/cayetanogros/GrosConvert/main/docs/img/video-en.jpg" width="640" alt="Watch the GrosConvert video">
 </a>
 
 <br>
